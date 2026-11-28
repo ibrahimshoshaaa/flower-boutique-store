@@ -5,7 +5,7 @@ import { blogPosts } from "@/lib/data";
 
 export const metadata: Metadata = {
   title: "المدونة",
-  description: "نصائح للعناية بالورد وأحدث صيحات تنسيقات الزهور من بوتيك الورد الفاخر.",
+  description: "نصائح للعناية بالورد وأحدث صيحات تنسيقات الزهور من شو فلورست.",
 };
 
 export default function BlogPage() {

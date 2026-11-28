@@ -82,7 +82,7 @@ export default function ShopPage() {
           <p className="mt-2 text-muted">جرّبي كلمة بحث مختلفة أو تصنيفًا آخر.</p>
         </div>
       ) : (
-        <div className="grid grid-cols-1 gap-x-6 gap-y-10 sm:grid-cols-2 lg:grid-cols-3">
+        <div className="grid grid-cols-2 gap-x-4 gap-y-8 sm:gap-x-6 sm:gap-y-10 lg:grid-cols-3">
           {filtered.map((p) => (
             <ProductCard key={p.slug} product={p} />
           ))}

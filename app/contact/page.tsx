@@ -5,7 +5,7 @@ import { HeadsetIcon, MailIcon, PhoneIcon, PinIcon } from "@/components/Icons";
 
 export const metadata: Metadata = {
   title: "تواصل معنا",
-  description: "تواصلي مع بوتيك الورد الفاخر لأي استفسار أو طلب خاص.",
+  description: "تواصلي مع شو فلورست لأي استفسار أو طلب خاص.",
 };
 
 export default function ContactPage() {

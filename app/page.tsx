@@ -18,7 +18,7 @@ import {
 } from "@/components/Icons";
 
 export const metadata: Metadata = {
-  title: "بوتيك الورد الفاخر | ورود جميلة لكل لحظة مميزة",
+  title: "شو فلورست | ورود جميلة لكل لحظة مميزة",
 };
 
 function SectionHead({
@@ -50,9 +50,7 @@ export default function Home() {
             ورود طازجة… انطباعات تدوم.
           </span>
           <h1 className="mt-3 font-heading text-[54px] font-bold leading-[1.15] md:text-[60px]">
-            بوتيك <span className="text-brand">الورد</span>
-            <br />
-            الفاخر
+            شو <span className="text-brand">فلورست</span>
           </h1>
           <p className="mt-2 text-[19px] font-medium">
             ورود جميلة لكل لحظة مميزة
@@ -194,10 +192,10 @@ export default function Home() {
         </div>
         <div>
           <h2 className="font-heading text-[36px] font-bold leading-tight">
-            عن <span className="text-brand">البوتيك</span>
+            عن <span className="text-brand">شو فلورست</span>
           </h2>
           <p className="mb-6 mt-3 leading-[1.9] text-muted">
-            بوتيك الورد الفاخر أكثر من مجرد محل ورد. نحن هنا لنضيف الجمال
+            شو فلورست أكثر من مجرد محل ورد. نحن هنا لنضيف الجمال
             والأناقة لحياتك بتصاميم ورد مذهلة، نصنعها بحب لكل مناسباتك.
           </p>
           <Link

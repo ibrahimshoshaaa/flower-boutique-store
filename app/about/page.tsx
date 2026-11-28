@@ -13,7 +13,7 @@ import {
 export const metadata: Metadata = {
   title: "من نحن",
   description:
-    "تعرفي على بوتيك الورد الفاخر — قصتنا، وقيمنا، ولماذا تختارين ورودنا لكل مناسباتك.",
+    "تعرفي على شو فلورست — قصتنا، وقيمنا، ولماذا تختارين ورودنا لكل مناسباتك.",
 };
 
 export default function AboutPage() {
@@ -33,10 +33,10 @@ export default function AboutPage() {
         </div>
         <div>
           <h1 className="font-heading text-[42px] font-bold leading-tight">
-            عن <span className="text-brand">البوتيك</span>
+            عن <span className="text-brand">شو فلورست</span>
           </h1>
           <p className="mt-4 leading-[1.95] text-muted">
-            بوتيك الورد الفاخر أكثر من مجرد محل ورد. بدأنا بحلم بسيط: أن نضع
+            شو فلورست أكثر من مجرد محل ورد. بدأنا بحلم بسيط: أن نضع
             الجمال بين يدي كل من يحب، وأن نجعل الورد لغة يفهمها الجميع. نحن هنا
             لنضيف الجمال والأناقة لحياتك بتصاميم ورد مذهلة، نصنعها بحب لكل
             مناسباتك.

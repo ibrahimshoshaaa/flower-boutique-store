@@ -21,11 +21,11 @@ const tajawal = Tajawal({
 
 export const metadata: Metadata = {
   title: {
-    default: "بوتيك الورد الفاخر | ورود جميلة لكل لحظة مميزة",
-    template: "%s | بوتيك الورد الفاخر",
+    default: "شو فلورست | ورود جميلة لكل لحظة مميزة",
+    template: "%s | شو فلورست",
   },
   description:
-    "بوتيك الورد الفاخر — ورود طازجة وفاخرة لكل مناسبة. توصيل في نفس اليوم داخل القاهرة، والدفع عند الاستلام.",
+    "شو فلورست — ورود طازجة وفاخرة لكل مناسبة. توصيل في نفس اليوم داخل القاهرة، والدفع عند الاستلام.",
 };
 
 export default function RootLayout({ children }: LayoutProps<"/">) {

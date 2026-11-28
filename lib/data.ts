@@ -214,9 +214,9 @@ export function getPost(slug: string): BlogPost | undefined {
 }
 
 export const STORE = {
-  name: "بوتيك الورد الفاخر",
-  nameEn: "Luxury Flower Boutique",
-  email: "hello@flowerboutique.com",
+  name: "شو فلورست",
+  nameEn: "ShoFlorist",
+  email: "hello@shoflorist.com",
   address: "123 شارع الورد، القاهرة",
   phone: "+20 100 123 4567",
 };

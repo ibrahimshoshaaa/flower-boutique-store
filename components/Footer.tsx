@@ -21,9 +21,9 @@ export default function Footer() {
               <RoseMark className="h-7 w-7" />
             </span>
             <span className="font-heading text-[21px] font-bold leading-[1.15]">
-              بوتيك الورد
+              شو
               <br />
-              الفاخر
+              فلورست
             </span>
           </Link>
           <p className="mt-4 text-[13.5px]">ورود اليوم، وسعادة دائمة.</p>

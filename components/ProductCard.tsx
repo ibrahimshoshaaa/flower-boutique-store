@@ -34,7 +34,7 @@ export default function ProductCard({ product }: { product: Product }) {
             </span>
           )}
         </div>
-        <h3 className="mt-3 text-center font-heading text-[19px] font-bold leading-snug">
+        <h3 className="mt-3 text-center font-heading text-[16px] font-bold leading-snug sm:text-[19px]">
           {product.name}
         </h3>
         <div className="mt-1 flex items-center justify-center gap-2">
@@ -46,7 +46,7 @@ export default function ProductCard({ product }: { product: Product }) {
       </Link>
       <button
         onClick={handleAdd}
-        className={`mx-auto mt-3 flex w-[75%] items-center justify-center gap-2 rounded-full py-2.5 text-sm font-bold text-white transition-colors ${
+        className={`mx-auto mt-3 flex w-[92%] items-center justify-center gap-2 rounded-full py-2.5 text-sm font-bold text-white transition-colors sm:w-[75%] ${
           added ? "bg-forest" : "bg-brand hover:bg-brand-dark"
         }`}
       >
