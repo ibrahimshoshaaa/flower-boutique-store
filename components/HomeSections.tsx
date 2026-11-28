@@ -23,7 +23,7 @@ export function ProductCarousel() {
 
   return (
     <div className="relative">
-      <div className="grid grid-cols-2 gap-4 sm:gap-6 lg:grid-cols-3">
+      <div className="grid grid-cols-3 gap-2 sm:gap-6">
         {shown.map((p) => (
           <ProductCard key={p.slug} product={p} />
         ))}
@@ -31,33 +31,17 @@ export function ProductCarousel() {
       <button
         onClick={prev}
         aria-label="السابق"
-        className="absolute -right-2 top-[38%] hidden h-10 w-10 items-center justify-center rounded-full bg-white shadow-md transition hover:bg-blush-bg md:flex lg:-right-5"
+        className="absolute -right-2 top-[38%] flex h-8 w-8 items-center justify-center rounded-full bg-white shadow-md transition hover:bg-blush-bg md:h-10 md:w-10 lg:-right-5"
       >
-        <ChevronRightIcon className="h-5 w-5" />
+        <ChevronRightIcon className="h-4 w-4 md:h-5 md:w-5" />
       </button>
       <button
         onClick={next}
         aria-label="التالي"
-        className="absolute -left-2 top-[38%] hidden h-10 w-10 items-center justify-center rounded-full bg-white shadow-md transition hover:bg-blush-bg md:flex lg:-left-5"
+        className="absolute -left-2 top-[38%] flex h-8 w-8 items-center justify-center rounded-full bg-white shadow-md transition hover:bg-blush-bg md:h-10 md:w-10 lg:-left-5"
       >
-        <ChevronLeftIcon className="h-5 w-5" />
+        <ChevronLeftIcon className="h-4 w-4 md:h-5 md:w-5" />
       </button>
-      <div className="mt-6 flex justify-center gap-2 md:hidden">
-        <button
-          onClick={prev}
-          aria-label="السابق"
-          className="flex h-10 w-10 items-center justify-center rounded-full bg-white shadow-md"
-        >
-          <ChevronRightIcon className="h-5 w-5" />
-        </button>
-        <button
-          onClick={next}
-          aria-label="التالي"
-          className="flex h-10 w-10 items-center justify-center rounded-full bg-white shadow-md"
-        >
-          <ChevronLeftIcon className="h-5 w-5" />
-        </button>
-      </div>
     </div>
   );
 }

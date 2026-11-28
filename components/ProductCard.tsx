@@ -34,19 +34,19 @@ export default function ProductCard({ product }: { product: Product }) {
             </span>
           )}
         </div>
-        <h3 className="mt-3 text-center font-heading text-[16px] font-bold leading-snug sm:text-[19px]">
+        <h3 className="mt-2 text-center font-heading text-[12px] font-bold leading-tight sm:mt-3 sm:text-[16px] sm:leading-snug md:text-[19px]">
           {product.name}
         </h3>
-        <div className="mt-1 flex items-center justify-center gap-2">
-          <span className="font-bold text-brand">{formatPrice(product.price)}</span>
-          <span className="text-sm text-muted line-through">
+        <div className="mt-1 flex items-center justify-center gap-1 sm:gap-2">
+          <span className="text-[13px] font-bold text-brand sm:text-base">{formatPrice(product.price)}</span>
+          <span className="text-[11px] text-muted line-through sm:text-sm">
             {formatPrice(product.oldPrice)}
           </span>
         </div>
       </Link>
       <button
         onClick={handleAdd}
-        className={`mx-auto mt-3 flex w-[92%] items-center justify-center gap-2 rounded-full py-2.5 text-sm font-bold text-white transition-colors sm:w-[75%] ${
+        className={`mx-auto mt-2 flex w-[92%] items-center justify-center gap-1 rounded-full py-2 text-[12px] font-bold text-white transition-colors sm:mt-3 sm:w-[75%] sm:gap-2 sm:py-2.5 sm:text-sm ${
           added ? "bg-forest" : "bg-brand hover:bg-brand-dark"
         }`}
       >
