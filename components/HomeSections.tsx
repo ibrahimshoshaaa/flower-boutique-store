@@ -1,6 +1,6 @@
 "use client";
 
-import { useState } from "react";
+import { useRef, useState } from "react";
 import Image from "next/image";
 import { products, testimonials } from "@/lib/data";
 import ProductCard from "./ProductCard";
@@ -21,9 +21,29 @@ export function ProductCarousel() {
   const next = () => setStart((s) => (s >= maxStart ? 0 : s + 1));
   const shown = products.slice(start, start + visible);
 
+  /* Swipe by hand: drag left = next set, drag right = previous set */
+  const touchX = useRef<number | null>(null);
+  const onTouchStart = (e: React.TouchEvent) => {
+    touchX.current = e.touches[0].clientX;
+  };
+  const onTouchEnd = (e: React.TouchEvent) => {
+    if (touchX.current === null) return;
+    const dx = e.changedTouches[0].clientX - touchX.current;
+    touchX.current = null;
+    if (dx < -50) next();
+    else if (dx > 50) prev();
+  };
+
   return (
-    <div className="relative">
-      <div className="grid grid-cols-3 gap-2 sm:gap-6">
+    <div
+      className="relative touch-pan-y"
+      onTouchStart={onTouchStart}
+      onTouchEnd={onTouchEnd}
+    >
+      <div
+        key={start}
+        className="grid animate-carousel-in grid-cols-3 gap-2 sm:gap-6"
+      >
         {shown.map((p) => (
           <ProductCard key={p.slug} product={p} />
         ))}
