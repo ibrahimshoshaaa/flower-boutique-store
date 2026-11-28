@@ -98,23 +98,23 @@ export default function Home() {
       </section>
 
       {/* ---------- Wide banner ---------- */}
-      <div className="mx-6 grid grid-cols-1 overflow-hidden rounded-[20px] bg-forest text-white md:mx-14 md:grid-cols-[1.2fr_1fr]">
-        <div className="px-8 py-11 md:px-10">
-          <h2 className="font-heading text-[36px] font-bold leading-[1.3]">
+      <div className="mx-6 grid grid-cols-[1.15fr_1fr] overflow-hidden rounded-[20px] bg-forest text-white md:mx-14">
+        <div className="px-4 py-6 md:px-10 md:py-11">
+          <h2 className="font-heading text-[22px] font-bold leading-[1.3] md:text-[36px]">
             اجعلي لحظاتك
             <br />
             أكثر تميزًا
           </h2>
-          <p className="mb-5 mt-2 text-white/75">مع تنسيقاتنا الراقية من الورد.</p>
+          <p className="mb-4 mt-2 text-[12px] text-white/75 md:mb-5 md:text-base">مع تنسيقاتنا الراقية من الورد.</p>
           <Link
             href="/shop"
-            className="inline-flex items-center gap-2 rounded-full bg-brand px-6 py-3 text-sm font-bold text-white transition-colors hover:bg-brand-dark"
+            className="inline-flex items-center gap-1.5 rounded-full bg-brand px-4 py-2 text-xs font-bold text-white transition-colors hover:bg-brand-dark md:gap-2 md:px-6 md:py-3 md:text-sm"
           >
             تسوقي الآن
             <ArrowLeftIcon className="h-4 w-4" />
           </Link>
         </div>
-        <div className="relative h-[280px] md:h-auto">
+        <div className="relative min-h-[180px] md:h-auto">
           <Image
             src="/images/rose-vase.jpg"
             alt="وردة وردية في مزهرية"
@@ -128,7 +128,7 @@ export default function Home() {
       {/* ---------- Why choose us ---------- */}
       <section className="px-6 py-14 md:px-14">
         <SectionHead title="لماذا" accent="تختارينا؟" sub="لأنك تستحقين الأفضل." />
-        <div className="grid grid-cols-2 gap-6 text-center md:grid-cols-4">
+        <div className="grid grid-cols-4 gap-3 text-center md:gap-6">
           {[
             { Icon: DiamondIcon, label: "ورود بجودة فاخرة" },
             { Icon: GiftIcon, label: "تغليف أنيق" },
@@ -136,10 +136,10 @@ export default function Home() {
             { Icon: SmileIcon, label: "سعادة عملائنا" },
           ].map(({ Icon, label }) => (
             <div key={label}>
-              <span className="mx-auto mb-3 flex h-16 w-16 items-center justify-center rounded-full bg-blush-bg">
-                <Icon className="h-7 w-7 text-brand" />
+              <span className="mx-auto mb-2 flex h-10 w-10 items-center justify-center rounded-full bg-blush-bg md:mb-3 md:h-16 md:w-16">
+                <Icon className="h-5 w-5 text-brand md:h-7 md:w-7" />
               </span>
-              <b className="text-[15px]">{label}</b>
+              <b className="text-[11px] leading-snug md:text-[15px]">{label}</b>
             </div>
           ))}
         </div>
@@ -162,7 +162,7 @@ export default function Home() {
       {/* ---------- Services ---------- */}
       <section className="px-6 py-14 md:px-14">
         <SectionHead title="" accent="خدماتنا" sub="ورود مدروسة لكل مناسبة." />
-        <div className="grid grid-cols-2 gap-6 text-center md:grid-cols-4">
+        <div className="grid grid-cols-4 gap-3 text-center md:gap-6">
           {[
             { Icon: CalendarIcon, label: "توصيل في نفس اليوم" },
             { Icon: FlowerIcon, label: "تنسيقات مخصصة" },
@@ -170,17 +170,17 @@ export default function Home() {
             { Icon: HeartIcon, label: "ورود المناسبات الخاصة" },
           ].map(({ Icon, label }) => (
             <div key={label}>
-              <span className="mx-auto mb-3 flex h-16 w-16 items-center justify-center rounded-full bg-blush-bg">
-                <Icon className="h-7 w-7 text-brand" />
+              <span className="mx-auto mb-2 flex h-10 w-10 items-center justify-center rounded-full bg-blush-bg md:mb-3 md:h-16 md:w-16">
+                <Icon className="h-5 w-5 text-brand md:h-7 md:w-7" />
               </span>
-              <b className="text-[15px] leading-relaxed">{label}</b>
+              <b className="text-[11px] leading-snug md:text-[15px] md:leading-relaxed">{label}</b>
             </div>
           ))}
         </div>
       </section>
 
       {/* ---------- About ---------- */}
-      <section className="grid grid-cols-1 items-center gap-10 px-6 pb-14 md:grid-cols-2 md:px-14">
+      <section className="grid grid-cols-2 items-center gap-4 px-6 pb-14 md:gap-10 md:px-14">
         <div className="relative aspect-[4/3.4] overflow-hidden rounded-2xl bg-blush-bg">
           <Image
             src="/images/about.jpg"
@@ -191,16 +191,16 @@ export default function Home() {
           />
         </div>
         <div>
-          <h2 className="font-heading text-[36px] font-bold leading-tight">
+          <h2 className="font-heading text-[22px] font-bold leading-tight md:text-[36px]">
             عن <span className="text-brand">شو فلورست</span>
           </h2>
-          <p className="mb-6 mt-3 leading-[1.9] text-muted">
+          <p className="mb-4 mt-2 text-[12px] leading-[1.9] text-muted md:mb-6 md:mt-3 md:text-base">
             شو فلورست أكثر من مجرد محل ورد. نحن هنا لنضيف الجمال
             والأناقة لحياتك بتصاميم ورد مذهلة، نصنعها بحب لكل مناسباتك.
           </p>
           <Link
             href="/about"
-            className="inline-flex items-center gap-2 rounded-full bg-brand px-6 py-3 text-sm font-bold text-white transition-colors hover:bg-brand-dark"
+            className="inline-flex items-center gap-1.5 rounded-full bg-brand px-4 py-2 text-xs font-bold text-white transition-colors hover:bg-brand-dark md:gap-2 md:px-6 md:py-3 md:text-sm"
           >
             اعرفي المزيد
             <ArrowLeftIcon className="h-4 w-4" />
@@ -222,7 +222,7 @@ export default function Home() {
       {/* ---------- Blog preview ---------- */}
       <section className="px-6 py-14 md:px-14">
         <SectionHead title="من" accent="مدونتنا" sub="نصائح للعناية بالورد وأحدث الصيحات." />
-        <div className="grid grid-cols-1 gap-6 sm:grid-cols-3">
+        <div className="grid grid-cols-3 gap-3 sm:gap-6">
           {blogPosts.map((post) => (
             <Link key={post.slug} href={`/blog/${post.slug}`} className="group">
               <div className="relative aspect-[16/11] overflow-hidden rounded-2xl bg-blush-bg">
@@ -234,10 +234,10 @@ export default function Home() {
                   className="object-cover transition-transform duration-500 group-hover:scale-105"
                 />
               </div>
-              <h3 className="mt-3 font-heading text-[18px] font-bold leading-relaxed">
+              <h3 className="mt-2 font-heading text-[12px] font-bold leading-snug sm:mt-3 sm:text-[18px] sm:leading-relaxed">
                 {post.title}
               </h3>
-              <span className="mt-1 block text-[13px] font-bold text-brand">
+              <span className="mt-1 block text-[10px] font-bold text-brand sm:text-[13px]">
                 اقرئي المزيد ←
               </span>
             </Link>
@@ -246,21 +246,21 @@ export default function Home() {
       </section>
 
       {/* ---------- CTA banner ---------- */}
-      <div className="mx-6 mb-14 grid grid-cols-1 overflow-hidden rounded-[20px] bg-[#fbd9e6] md:mx-14 md:grid-cols-[1.2fr_1fr]">
-        <div className="px-8 py-11 md:px-10">
-          <h2 className="font-heading text-[36px] font-bold leading-[1.3]">
+      <div className="mx-6 mb-14 grid grid-cols-[1.2fr_1fr] overflow-hidden rounded-[20px] bg-[#fbd9e6] md:mx-14">
+        <div className="px-4 py-6 md:px-10 md:py-11">
+          <h2 className="font-heading text-[22px] font-bold leading-[1.3] md:text-[36px]">
             أضيفي الجمال <span className="text-brand">لبيتك</span>
           </h2>
-          <p className="mb-5 mt-2 text-[#7a5563]">تسوقي الآن واجعلي أحدهم يبتسم.</p>
+          <p className="mb-4 mt-2 text-[12px] text-[#7a5563] md:mb-5 md:text-base">تسوقي الآن واجعلي أحدهم يبتسم.</p>
           <Link
             href="/shop"
-            className="inline-flex items-center gap-2 rounded-full bg-forest px-6 py-3 text-sm font-bold text-white transition-colors hover:bg-forest-2"
+            className="inline-flex items-center gap-1.5 rounded-full bg-forest px-4 py-2 text-xs font-bold text-white transition-colors hover:bg-forest-2 md:gap-2 md:px-6 md:py-3 md:text-sm"
           >
             تسوقي الآن
             <ArrowLeftIcon className="h-4 w-4" />
           </Link>
         </div>
-        <div className="relative h-[260px] md:h-auto">
+        <div className="relative min-h-[160px] md:h-auto">
           <Image
             src="/images/gift-box.jpg"
             alt="علبة هدية وردية مع الورد"
