@@ -29,7 +29,7 @@ export default function ProductCard({ product }: { product: Product }) {
             className="object-cover transition-transform duration-500 group-hover:scale-105"
           />
           {product.badge && (
-            <span className="absolute right-3 top-3 rounded-full bg-brand px-3 py-1 text-xs font-bold text-white shadow">
+            <span className="absolute right-2 top-2 rounded-full bg-brand px-2 py-0.5 text-[10px] font-bold text-white shadow sm:right-3 sm:top-3 sm:px-3 sm:py-1 sm:text-xs">
               {product.badge}
             </span>
           )}
@@ -46,7 +46,7 @@ export default function ProductCard({ product }: { product: Product }) {
       </Link>
       <button
         onClick={handleAdd}
-        className={`mx-auto mt-2 flex w-[92%] items-center justify-center gap-1 rounded-full py-2 text-[12px] font-bold text-white transition-colors sm:mt-3 sm:w-[75%] sm:gap-2 sm:py-2.5 sm:text-sm ${
+        className={`mx-auto mt-2 flex w-auto items-center justify-center gap-1 rounded-full px-4 py-1.5 text-[11px] font-bold text-white transition-colors sm:mt-3 sm:w-[75%] sm:gap-2 sm:py-2.5 sm:text-sm ${
           added ? "bg-forest" : "bg-brand hover:bg-brand-dark"
         }`}
       >

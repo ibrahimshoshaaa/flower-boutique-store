@@ -76,16 +76,16 @@ export default function Home() {
       </section>
 
       {/* ---------- Trust strip ---------- */}
-      <div className="grid grid-cols-4 bg-forest px-2 py-6 text-center text-white md:px-14 md:py-7">
+      <div className="grid grid-cols-4 bg-forest px-2 py-4 text-center text-white md:px-14 md:py-7">
         {[
-          { Icon: TruckIcon, b: "شحن مجاني", s: "للطلبات فوق 750 جنيه" },
+          { Icon: TruckIcon, b: "شحن مجاني", s: "فوق 750 جنيه" },
           { Icon: ShieldIcon, b: "دفع آمن", s: "آمن 100%" },
-          { Icon: HeartIcon, b: "ورود طازجة وفاخرة", s: "تقطف يوم بيوم" },
+          { Icon: HeartIcon, b: "ورود طازجة", s: "تقطف يوم بيوم" },
           { Icon: HeadsetIcon, b: "دعم 24/7", s: "موجودين دايمًا" },
         ].map(({ Icon, b, s }) => (
           <div key={b} className="px-1 py-2">
-            <Icon className="mx-auto mb-1.5 h-5 w-5 md:mb-2 md:h-7 md:w-7" />
-            <b className="block text-[11px] leading-snug md:text-sm">{b}</b>
+            <Icon className="mx-auto mb-1 h-4 w-4 md:mb-2 md:h-7 md:w-7" />
+            <b className="block text-[10px] leading-snug md:text-sm">{b}</b>
             <span className="block text-[9px] leading-snug text-white/70 md:text-xs">{s}</span>
           </div>
         ))}
