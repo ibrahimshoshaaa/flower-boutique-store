@@ -61,10 +61,11 @@ export default function Footer() {
           <h4 className="mb-4 text-[15px] font-bold text-white">خدمة العملاء</h4>
           <div className="flex flex-col gap-2.5 text-[13.5px]">
             <Link href="/track" className="hover:text-white">تتبع الطلب</Link>
-            <Link href="/shop" className="hover:text-white">الشحن والتوصيل</Link>
-            <Link href="/about" className="hover:text-white">الإرجاع والاستبدال</Link>
-            <Link href="/contact" className="hover:text-white">الأسئلة الشائعة</Link>
-            <Link href="/contact" className="hover:text-white">الشروط والأحكام</Link>
+            <Link href="/shipping" className="hover:text-white">الشحن والتوصيل</Link>
+            <Link href="/returns" className="hover:text-white">الإرجاع والاستبدال</Link>
+            <Link href="/faq" className="hover:text-white">الأسئلة الشائعة</Link>
+            <Link href="/terms" className="hover:text-white">الشروط والأحكام</Link>
+            <Link href="/privacy" className="hover:text-white">سياسة الخصوصية</Link>
           </div>
         </div>
 
