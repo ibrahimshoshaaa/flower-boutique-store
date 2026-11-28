@@ -44,20 +44,20 @@ export default function Home() {
   return (
     <>
       {/* ---------- Hero ---------- */}
-      <section className="grid grid-cols-1 items-center gap-10 px-6 py-12 md:grid-cols-2 md:px-14">
+      <section className="grid grid-cols-2 items-center gap-4 px-4 py-8 md:gap-10 md:px-14 md:py-12">
         <div>
-          <span className="text-xs font-bold tracking-[2px] text-muted">
+          <span className="text-[10px] font-bold tracking-[1px] text-muted md:text-xs md:tracking-[2px]">
             ورود طازجة… انطباعات تدوم.
           </span>
-          <h1 className="mt-3 font-heading text-[54px] font-bold leading-[1.15] md:text-[60px]">
+          <h1 className="mt-2 font-heading text-[30px] font-bold leading-[1.2] md:mt-3 md:text-[60px] md:leading-[1.15]">
             شو <span className="text-brand">فلورست</span>
           </h1>
-          <p className="mt-2 text-[19px] font-medium">
+          <p className="mt-2 text-[13px] font-medium md:text-[19px]">
             ورود جميلة لكل لحظة مميزة
           </p>
           <Link
             href="/shop"
-            className="mt-6 inline-flex items-center gap-2 rounded-full bg-brand px-7 py-3 font-bold text-white transition-colors hover:bg-brand-dark"
+            className="mt-4 inline-flex items-center gap-1.5 rounded-full bg-brand px-4 py-2 text-sm font-bold text-white transition-colors hover:bg-brand-dark md:mt-6 md:gap-2 md:px-7 md:py-3 md:text-base"
           >
             تسوقي المجموعة
             <ArrowLeftIcon className="h-4 w-4" />
