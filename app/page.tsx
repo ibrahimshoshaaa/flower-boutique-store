@@ -44,20 +44,20 @@ export default function Home() {
   return (
     <>
       {/* ---------- Hero ---------- */}
-      <section className="grid grid-cols-2 items-center gap-4 px-4 py-8 md:gap-10 md:px-14 md:py-12">
+      <section className="grid grid-cols-[1fr_1.25fr] items-center gap-4 px-4 py-8 md:grid-cols-2 md:gap-10 md:px-14 md:py-12">
         <div>
           <span className="text-[10px] font-bold tracking-[1px] text-muted md:text-xs md:tracking-[2px]">
             ورود طازجة… انطباعات تدوم.
           </span>
-          <h1 className="mt-2 font-heading text-[30px] font-bold leading-[1.2] md:mt-3 md:text-[60px] md:leading-[1.15]">
+          <h1 className="mt-2 font-heading text-[36px] font-bold leading-[1.15] md:mt-3 md:text-[60px] md:leading-[1.15]">
             شو <span className="text-brand">فلورست</span>
           </h1>
-          <p className="mt-2 text-[13px] font-medium md:text-[19px]">
+          <p className="mt-2 text-[14px] font-medium md:text-[19px]">
             ورود جميلة لكل لحظة مميزة
           </p>
           <Link
             href="/shop"
-            className="mt-4 inline-flex items-center gap-1.5 rounded-full bg-brand px-4 py-2 text-sm font-bold text-white transition-colors hover:bg-brand-dark md:mt-6 md:gap-2 md:px-7 md:py-3 md:text-base"
+            className="mt-4 inline-flex items-center gap-1.5 rounded-full bg-brand px-3 py-2 text-xs font-bold text-white transition-colors hover:bg-brand-dark md:mt-6 md:gap-2 md:px-7 md:py-3 md:text-base"
           >
             تسوقي المجموعة
             <ArrowLeftIcon className="h-4 w-4" />
@@ -100,7 +100,7 @@ export default function Home() {
       {/* ---------- Wide banner ---------- */}
       <div className="mx-6 grid grid-cols-[1.15fr_1fr] overflow-hidden rounded-[20px] bg-forest text-white md:mx-14">
         <div className="px-4 py-6 md:px-10 md:py-11">
-          <h2 className="font-heading text-[22px] font-bold leading-[1.3] md:text-[36px]">
+          <h2 className="font-heading text-[26px] font-bold leading-[1.3] md:text-[36px]">
             اجعلي لحظاتك
             <br />
             أكثر تميزًا
@@ -114,13 +114,13 @@ export default function Home() {
             <ArrowLeftIcon className="h-4 w-4" />
           </Link>
         </div>
-        <div className="relative min-h-[180px] md:h-auto">
+        <div className="relative min-h-[180px] overflow-hidden md:h-auto">
           <Image
             src="/images/rose-vase.jpg"
             alt="وردة وردية في مزهرية"
             fill
             sizes="(max-width: 768px) 100vw, 40vw"
-            className="object-cover"
+            className="origin-[35%_15%] scale-[1.8] object-cover md:scale-100"
           />
         </div>
       </div>
